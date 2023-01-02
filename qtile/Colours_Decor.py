@@ -10,6 +10,8 @@ from qtile_extras.widget.decorations import RectDecoration#, BorderDecoration
 # Import the necessary libraries
 import json, os, glob
 
+import utils.transport
+import utils.session
 colors_1 = ["#600060", "#992A88", "#758CCA", "#C1F4B6", ""]
 
 colors_2 = ["#C2B2B4", "#6B4E71", "#3A4454", "#53687E", "#F5DDDD"]
